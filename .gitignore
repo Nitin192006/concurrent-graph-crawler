@@ -1,0 +1,20 @@
+# Security / Secrets
+.env
+
+# Virtual Environments
+venv/
+env/
+
+# Python Cache (Auto-generated)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
